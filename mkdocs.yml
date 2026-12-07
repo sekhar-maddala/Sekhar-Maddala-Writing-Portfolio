@@ -5,9 +5,10 @@ repo_url: https://github.com/sekhar-maddala/Sekhar-Maddala-Writing-Portfolio.git
 theme:
   name: material
   language: en
-  nav:
-   - Home: index.md
-   - About: about.md
-   - Portfolio: my- Writing Samples:
-   - User Documentation: portfolio/user-documentation.md
-   - Curriculum Vitae: cv.md
+nav:
+  - Home: index.md
+  - About: about.md
+  - Portfolio: 
+
+    - "User Documentation": portfolio.md
+    - "Curriculum Vitae": cv.md

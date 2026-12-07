@@ -1,0 +1,19 @@
+site_name: Sekhar Maddala-Writing Portfolio
+site_description: A collection of my writing samples, including user documentation, andmy curriculum vitae.
+site_author: SRSC Sekhar Maddala
+repo_url: https://github.com/sekhar-maddala/Sekhar-Maddala-Writing-Portfolio.git
+repo_name: 
+theme:
+  name: material
+  language: en
+  features:
+navigation.tabs
+navigation.sections
+content.code.copy
+
+nav:
+Home: index.md
+About: about.md
+Portfolio:
+'User Documentation': portfolio/user-documentation.md
+'Curriculum Vitae': cv.md

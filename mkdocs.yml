@@ -8,7 +8,5 @@ theme:
 nav:
   - Home: index.md
   - About: about.md
-  - Portfolio: 
-
-    - "User Documentation": portfolio.md
-    - "Curriculum Vitae": cv.md
+  - "User Documentation": portfolio.md
+  - "Curriculum Vitae": cv.md

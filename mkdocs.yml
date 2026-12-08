@@ -6,7 +6,10 @@ theme:
   name: material
   features:
     - navigation.tabs
+    - navigation.tabs.sticky
+    - navigation.expand
     - navigation.sections
+    - navigation.path
     - toc.integrate
     - navigation.top
     - search.suggest

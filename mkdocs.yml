@@ -50,3 +50,21 @@ nav:
   - About: about.md
   - "User Documentation": portfolio.md
   - "Curriculum Vitae": cv.md
+
+markdown_extensions:
+  - pymdownx.highlight:
+      anchor_linenums: true
+  - pymdownx.inlinehilite
+  - pymdownx.snippets
+  - admonition
+  - pymdownx.arithmatex:
+      generic: true
+  - footnotes
+  - pymdownx.details
+  - pymdownx.superfences
+  - pymdownx.mark
+  - attr_list
+  - pymdownx.emoji
+  
+copyright: 
+  2026 <a href="https://github.com/sekhar-maddala"  target="_blank" rel="noopener">Sekhar Maddala</a>

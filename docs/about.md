@@ -26,4 +26,5 @@ I am a Technical/SEO Content Writer with 9+ years of experience in creating scal
 - **Cross-functional colloboration**
 - **AI assisted documentation**
 - **Technical editing & Quality assurance**
-- **Google developer documemntation style guide;** Authored and maintained docs adhering to style guide
+- **Google developer documemntation style guide:** Authored and maintained docs adhering to style guide
+- **Graphics:** Adobe Photoshop, Adobe Premiere Pro

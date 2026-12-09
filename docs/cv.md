@@ -9,3 +9,5 @@ Technical/SEO Content Writer with 9+ years of experience in creating scalable te
 
 - **Technical Documentation:** DITA/XML, Structured Authoring, API Documentation, User Guides, Installation Guides, Knowledge Bases
 - **Tools & Platforms:** Confluence, Jira, Git/GitHub, Markdown, Snagit, Camtasia
+- **Development Methodologies:** Agile, SDLC, DDLC, Docs-as-Code
+- **Basic Programming & Web Technologies:** HTML, CSS

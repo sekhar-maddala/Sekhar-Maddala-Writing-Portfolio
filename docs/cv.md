@@ -12,6 +12,6 @@ Technical/SEO Content Writer with 9+ years of experience in creating scalable te
 - **Development Methodologies:** Agile, SDLC, DDLC, Docs-as-Code
 - **Basic Programming & Web Technologies:** HTML, CSS
 - Translate and synthesize complex technical information into simple help articles for targeted, global audiences by understanding readers' requirements and anticipated questions.
-Systematically collect data from stakeholders such as SMEs, PgMs, and cross-functional teams to document accurate, error-free, and easy-to-translate articles.
-Developed content with visually appealing elements such as flow charts, accordions, image maps, infographics, and videos.
-Completed sprint documentation with strong attention to detail under tight deadlines, with minimal TAT and supervision
+- Systematically collect data from stakeholders such as SMEs, PgMs, and cross-functional teams to document accurate, error-free, and easy-to-translate articles.
+- Developed content with visually appealing elements such as flow charts, accordions, image maps, infographics, and videos.
+- Completed sprint documentation with strong attention to detail under tight deadlines, with minimal TAT and supervision
